@@ -8,7 +8,7 @@ Run the server first. It will accept incoming client connections, each handled i
 
 ### Client
 
-Run the client to connect to the server and exchange messages. Type any message and press Enter to send it. As a special case, sending `hello` will receive `world` in response. The server will echo it back. To disconnect, type `disconnect` and press Enter. The server will reply with a goodbye message and close the connection.
+Run the client to connect to the server and exchange messages. Type any message and press Enter to send it. The server will echo it back. As a special case, sending `hello` will receive `world` in response. To disconnect, type `disconnect` and press Enter. The server will reply with a goodbye message and close the connection.
 
 ## Build
 
